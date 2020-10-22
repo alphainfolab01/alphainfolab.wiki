@@ -1,6 +1,6 @@
 When you want your brand or business to grow in other locations, then offering Franchise Business Opportunities is a good business plan. But, there are many things one must keep in mind before you go down the franchise path. One has to weigh between the pros and cons before you start your own Franchise business.
  
-Ways to increase an IT services Franchise Opportunities::
+Ways to increase an <a href="https://www.alphainfolab.com/franchise">IT services Franchise Opportunities</a>
 
     1. Build Brand Reputation: Your reputation says it all, so build a good reputation for yourself among customers as well as your clients and franchisees. 
 
