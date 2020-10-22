@@ -6,7 +6,7 @@ Ways to increase an <a href="https://www.alphainfolab.com/franchise">IT services
 
     2. Garner Goodwill: Goodwill in the market as a whole is good as this will show to your customers that your business deals with everyone honestly. Paying on time, maintaining a good relationship with competitors and clients, and helping the community help garner goodwill. 
 
-    3. Offer exciting promotions: Offering exciting promotions for new busines franchisees is a good way to attract new customers and help your franchisees make profits. 
+    3. Offer exciting promotions: Offering exciting promotions for new business franchisees is a good way to attract new customers and help your franchisees make profits. 
 
     4. Build strong relationships with your customers: Your customers are the most important part of your business. Making them happy should be your ultimate goal. This goal must also be shared by your franchisees. The better your services, the more customers will trust your brand and more franchisees will come forward to create business opportunities for you. 
 
@@ -16,7 +16,7 @@ Ways to increase an <a href="https://www.alphainfolab.com/franchise">IT services
 
     7. Make your presence felt online: Your online presence will matter a lot in order to woo new franchisees. You will need to create enticing content that engages them. Your online presence must show that you are one of the important brands in your industry.
 
-    8. Franchise Marketing Software: Adopting a good franchise marketing software will enable you to streamline your business model across to the franchisee and help them to implement the necessary business modules, showcase your products and reach the goals you have set as a business. 
+    8. Franchise Marketing Software: Adopting a good <a href="https://www.alphainfolab.com/franchise">Franchise Marketing Software</a> will enable you to streamline your business model across to the franchisee and help them to implement the necessary business modules, showcase your products and reach the goals you have set as a business. 
 
     9. Meet new prospects at Conferences: Conferences are a great way to meet prospective franchisees, so if you get a chance throw yourself at such opportunities. Make sure you showcase the best parts of your business in order to woo them. 
 
